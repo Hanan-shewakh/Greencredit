@@ -1,0 +1,36 @@
+{
+  "model": "Gradient Boosting",
+  "target": "defaulted",
+  "features": [
+    "amount_usd",
+    "term_months",
+    "monthly_income_usd",
+    "existing_obligations",
+    "months_at_employer",
+    "num_dependents",
+    "payment_to_income",
+    "product_code",
+    "payment_frequency",
+    "loan_purpose",
+    "employment_sector",
+    "collateral_type"
+  ],
+  "train_loans": 31145,
+  "test_loans": 7787,
+  "test_metrics": {
+    "Logistic Regression": {
+      "ROC-AUC": 0.680457564506481,
+      "Recall (defaults caught)": 0.6112886048988285,
+      "Precision": 0.3504273504273504,
+      "Brier score": 0.1683751963158869
+    },
+    "Gradient Boosting": {
+      "ROC-AUC": 0.6879898463580854,
+      "Recall (defaults caught)": 0.5985090521831736,
+      "Precision": 0.35899073778345575,
+      "Brier score": 0.16748203161879205
+    }
+  },
+  "scikit_learn_version": "1.8.0",
+  "pandas_version": "3.0.0"
+}
