@@ -1,4 +1,4 @@
-"""Download the loan dataset to data/raw/loans.csv. Ready to use: no TODO here."""
+"""Download the loan dataset to data/raw/loans.csv. No setup needed."""
 import urllib.request
 from pathlib import Path
 

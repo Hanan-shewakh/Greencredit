@@ -8,13 +8,12 @@ git init || goto :error
 git checkout -b main || goto :error
 git add . || goto :error
 git commit -m "Add project skeleton" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Claude-Session: https://claude.ai/code/session_019MGDiB1i1By7AG4uurAS3Z" || goto :error
-git branch ml || goto :error
-git branch data || goto :error
-git branch app || goto :error
-git branch pitch || goto :error
+git branch Hanan || goto :error
+git branch Stella || goto :error
+git branch Difi || goto :error
 git remote add origin "%REPO_URL%" || goto :error
-git push -u origin main ml data app pitch || goto :error
-echo Done: main, ml, data, app and pitch are on GitHub.
+git push -u origin main Hanan Stella Difi || goto :error
+echo Done: main, Hanan, Stella and Difi are on GitHub.
 pause
 exit /b 0
 :error

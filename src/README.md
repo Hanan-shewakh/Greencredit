@@ -1,12 +1,14 @@
-# ML tasks (Hanan, AI & Data Analyst, branch `ml`)
+# Source code (Hanan, AI & Data Analyst)
 
-Order of work:
-1. `model.py`: baseline, then boosting. First version by 29 Nov 18:00.
-2. `scoring.py`: Green Score, final score, decision, recommendations.
-3. `waste.py`: bills and purchases checks.
-4. `service.py`: connect everything behind `evaluate`. Integration by 22:00.
-
-Run tests: `python -m unittest discover tests`
-
-Also needed: `data/benchmarks.csv` and the two sample files (see `data/README.md`).
-Until they are ready, use temporary numbers in your tests.
+| File | What it does |
+|---|---|
+| `contract.py` | Shared names and allowed values |
+| `service.py` | `evaluate(inputs)`: the single entry point the app calls |
+| `model.py` | Repayment model (`python -m src.model`) |
+| `scoring.py` | Green Score, final score, decision, recommendations |
+| `waste.py` | Bill and purchase checks |
+| `estimates.py` | Simple answers to kWh, m3 and kg |
+| `insights.py` | Default rate tables |
+| `portfolio.py` | Lender scenario on the test loans |
+| `country_data.py` | World Bank and IMF download (`python -m src.country_data`) |
+| `mock.py` | Placeholder results, kept for the contract test |

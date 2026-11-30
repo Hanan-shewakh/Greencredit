@@ -1,20 +1,13 @@
-# Data tasks (Hanan, AI & Data Analyst, branch `data`)
+# Data (Hanan, AI & Data Analyst)
 
-First version by 29 Nov 18:00. File formats: `docs/contract.md`.
+| File | Content | Status |
+|---|---|---|
+| `benchmarks.csv` | Monthly kWh, m3, kg per USD 1,000 revenue, by sector | **Assumptions** |
+| `conversions.csv` | Default price and sizes used for estimates | **Assumptions** |
+| `sample_bills.csv` | 12 months of electricity and water | **Made-up demo data** |
+| `sample_purchases.csv` | Purchases with overpriced rows and a duplicate | **Made-up demo data** |
+| `country_indicators.csv` | World Bank and IMF indicators | Filled by `python -m src.country_data` |
+| `raw/loans.csv` | Loan data (not in Git) | `python scripts/get_data.py` |
 
-1. `benchmarks.csv`: fill energy, water and waste per USD 1,000 of monthly revenue for each
-   sector. Put the link in `source`. If there is no source, write `assumption`.
-2. `country_indicators.csv`: African and South Asian countries (include Egypt). Suggested:
-   non-performing loans, account ownership, lending rate (World Bank); inflation and GDP
-   growth (IMF). One row per country and indicator. Use ISO3 codes.
-3. `sample_bills.csv`: about 12 months of electricity and water with 2-3 unusual months.
-4. `sample_purchases.csv`: a few items, with some overpriced rows and one duplicate.
-   Made-up samples must be called demo data in the app and pitch.
-- `conversions.csv`: figures that turn simple answers into usage (for example electricity
-   price per kWh, litres per water container, kg per waste bag), with a source or `assumption`.
-   Prices differ by country: put the country in the key.
-
-5. `notebooks/eda.ipynb`: 3 insights with charts.
-6. Send Stella the 3 insights and charts for the pitch.
-
-`raw/` holds downloaded data and is not committed.
+Conversion defaults are not country specific: change them in the app to local values, or
+edit the file. Replace assumptions with sourced values and put the link in `source`.
