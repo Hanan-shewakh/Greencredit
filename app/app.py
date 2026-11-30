@@ -356,8 +356,7 @@ def country_map() -> None:
                       coastlinecolor=GREY)
     st.plotly_chart(world)
     st.dataframe(rows[["country", "value", "year", "source"]], hide_index=True)
-    st.caption("Years differ by country. Country indicators are context only and are not "
-               "model inputs.")
+    st.caption("Years differ by country. Country indicators are context only and are not " "model inputs.")
 
 
 def model_page(metrics: dict) -> None:
