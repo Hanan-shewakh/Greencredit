@@ -14,5 +14,5 @@ Run from the project folder: `streamlit run app/app.py`. Tests: `tests/test_app.
 2. Branch `main`, main file `app/app.py`.
 3. The first start downloads the loan data and trains the model.
 
-Run `python -m src.country_data` and commit `data/country_indicators.csv` so the map
-shows without pressing the download button.
+Run `python -m src.country_data` and commit `data/country_indicators.csv` 
+The map shows without pressing the download button.
