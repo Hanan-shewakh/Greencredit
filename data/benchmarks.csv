@@ -1,7 +1,7 @@
 sector,energy_kwh,water_m3,waste_kg,source
-Agriculture,,,,
-Manufacturing,,,,
-Retail_Trade,,,,
-Construction,,,,
-Transport,,,,
-Informal_Sector,,,,
+Agriculture,250,120,60,assumption
+Manufacturing,600,40,90,assumption
+Retail_Trade,180,8,45,assumption
+Construction,220,25,200,assumption
+Transport,350,6,30,assumption
+Informal_Sector,150,15,40,assumption

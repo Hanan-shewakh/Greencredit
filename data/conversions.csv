@@ -1,1 +1,4 @@
 key,value,unit,source
+DEFAULT_electricity_price,0.10,USD per kWh,assumption
+DEFAULT_water_container,20,litres per container,assumption
+DEFAULT_waste_bag,10,kg per bag,assumption

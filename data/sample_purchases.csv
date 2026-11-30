@@ -1,1 +1,20 @@
 date,supplier,item,quantity,unit_price_usd
+2026-05-06,Supplier A,Plastic wrap (roll),40,11.74
+2026-06-20,Supplier B,Plastic wrap (roll),40,12.05
+2026-07-08,Supplier C,Plastic wrap (roll),40,12.23
+2026-08-21,Supplier A,Plastic wrap (roll),40,15.6
+2026-09-14,Supplier B,Plastic wrap (roll),40,12.1
+2026-10-25,Supplier C,Plastic wrap (roll),40,11.71
+2026-05-04,Supplier A,Cartons (100 pack),15,29.21
+2026-06-18,Supplier B,Cartons (100 pack),15,30.21
+2026-07-16,Supplier C,Cartons (100 pack),15,30.32
+2026-08-17,Supplier A,Cartons (100 pack),15,30.5
+2026-09-17,Supplier B,Cartons (100 pack),15,30.15
+2026-10-10,Supplier C,Cartons (100 pack),15,29.75
+2026-05-25,Supplier A,Diesel (litre),500,0.92
+2026-06-05,Supplier B,Diesel (litre),500,0.92
+2026-07-19,Supplier C,Diesel (litre),500,0.9
+2026-08-13,Supplier A,Diesel (litre),500,0.9
+2026-09-12,Supplier B,Diesel (litre),500,0.91
+2026-10-05,Supplier C,Diesel (litre),500,1.17
+2026-07-16,Supplier C,Cartons (100 pack),15,30.32

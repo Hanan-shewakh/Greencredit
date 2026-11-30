@@ -1,16 +1,17 @@
-# Demo script
+# Demo script (about 2.5 minutes)
 
-Owner: Stella | Branch: pitch | Draft: 29 Nov | Record: 30 Nov before 12:00 Cairo
-Needs: the connected app from Difi (not mock mode). Check the required video length.
+Owner: Stella (Pitch and Demo). Check the required video length. Record the real app.
+Before recording: start the app once so the model is ready, and run
+`python -m src.country_data` if you want to show the map.
 
-| Part | Time | Show |
+| Time | Do in the app | Say |
 |---|---|---|
-| Problem | 20 s | Who needs the loan and what is hard today |
-| Solar-powered shop | 40 s | Enter data, show score and decision |
-| Rural applicant | 40 s | Estimates, improvement plan |
-| Waste detection | 30 s | Flagged bills and purchases |
-| Limits and impact | 20 s | Synthetic data, assumptions, next steps |
+| 0:00-0:20 | Title screen | "Small projects need finance but have little data. GreenCredit AI helps a lender look at repayment and resource use together." |
+| 0:20-0:50 | Loan score: "Solar-powered shop", Evaluate | "Score 90 out of 100: 90% estimated repayment and a Green Score of 89. It qualifies for a green discount." |
+| 0:50-1:10 | "Plastic workshop", Evaluate, scroll to the plan | "Repayment is 82% but efficiency is weak: 55 overall, standard rate, with a plan that shows the points to gain." |
+| 1:10-1:40 | "Rural farm (estimates)", show the questions, Evaluate | "No meters? Estimate from spending and water containers, or say you don't know. Score 64, standard rate. Nobody is rejected for a low estimate alone." |
+| 1:40-2:05 | Waste detection tab | "On demo data it flags unusual months worth USD 235, and USD 723 of purchases to review." |
+| 2:05-2:25 | Insights: sector chart, scenario | "In a scenario with stated assumptions, reviewing risky loans lowers the default rate on the rest from 24.1% to 21.0%." |
+| 2:25-2:40 | Model and limits tab | "Synthetic Zimbabwe data and assumed benchmarks. A person keeps the final say. Next: a pilot with real data." |
 
-- [ ] Rehearse once with the real app
-- [ ] Say that example applicants are illustrative
-- [ ] Never record the mock results
+All applicants are illustrative. Flags are items to check, not proof of waste.
